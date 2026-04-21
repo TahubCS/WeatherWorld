@@ -207,11 +207,11 @@ class WeatherHomePage extends StatelessWidget {
                 ),
                 const SizedBox(height: 12),
                 SizedBox(
-                  height: 120,
+                  height: 130,
                   child: ListView.separated(
                     scrollDirection: Axis.horizontal,
                     itemCount: hourlyForecast.length,
-                    separatorBuilder: (_, __) => const SizedBox(width: 12),
+                    separatorBuilder: (context, index) => const SizedBox(width: 12),
                     itemBuilder: (context, index) {
                       final item = hourlyForecast[index];
                       return _HourlyForecastCard(item: item);
